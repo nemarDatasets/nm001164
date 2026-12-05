@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "AASD: An Open Non-Invasive EEG Dataset for Spontaneous Auditory Attention Switch Decoding",
-  "description": "The Auditory Attention Switching Dataset (AASD) is an open EEG collection for studying spontaneous auditory attention switching in natural listening environments. It contains recordings from 18 healthy native Mandarin-speaking adults, about 30 hours in total. It is intended to support auditory brain-computer interface research and the development of neural decoding algorithms for attention switches that are not externally cued.",
-  "methods_description": "EEG was recorded from 18 healthy volunteers aged 18-27 with a Neuroscan system at 500 Hz. The original Neuroscan CNT files were converted to BrainVision format (float32) in BIDS, with event markers written to events.tsv. No filtering, resampling or re-referencing was applied.",
+  "description": "The Auditory Attention Switching Dataset (AASD) is an open EEG collection for studying spontaneous auditory attention switching in natural listening environments, rather than externally cued transitions. It contains recordings from 18 healthy native Mandarin-speaking adults (about 30 hours in total) and supports development of neural decoding algorithms for auditory brain-computer interfaces.",
+  "methods_description": "Eighteen participants aged 18-27 each completed 60 trials of 60 s, organized into six randomized attention-switching blocks of 10 trials. EEG was recorded with a Neuroscan system at 500 Hz, including EOG, EMG and trigger channels, and converted to BIDS BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,18 +21,18 @@
       "term": "auditory attention"
     },
     {
-      "term": "attention switch decoding"
+      "term": "attention switching"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "spontaneous attention switching"
+      "term": "neural decoding"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Attention",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -63,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "13.74 GB (37 files)"
+    "13.74 GB (55 files)"
   ],
   "formats": [
     ".eeg",
@@ -73,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "86a164d92abdc1e21473166b9b25526e7ea606857800383ea81c180091d33d5e"
+  "source_hash": "9559aecba2d59a93dbbeca216eb74221653e94d5659d6cb247441fa7c9bcf2d1"
 }
