@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "AASD: An Open Non-Invasive EEG Dataset for Spontaneous Auditory Attention Switch Decoding",
-  "description": "The Auditory Attention Switching Dataset (AASD) is an open EEG collection for studying spontaneous auditory attention switching in natural listening environments, rather than externally cued transitions. It contains recordings from 18 healthy native Mandarin-speaking adults (about 30 hours in total) and supports development of neural decoding algorithms for auditory brain-computer interfaces.",
-  "methods_description": "Eighteen participants aged 18-27 each completed 60 trials of 60 s, organized into six randomized attention-switching blocks of 10 trials. EEG was recorded with a Neuroscan system at 500 Hz, including EOG, EMG and trigger channels, and converted to BIDS BrainVision format.",
+  "description": "The Auditory Attention Switching Dataset (AASD) is an open EEG collection for studying spontaneous auditory attention switching in natural listening environments, as opposed to externally cued transitions. It contains recordings from 18 healthy Mandarin-speaking adults who each completed 60 one-minute trials organized into six randomized attention-switching blocks. The dataset supports auditory brain-computer interface research and the development of neural decoding algorithms for attention switching.",
+  "methods_description": "Eighteen healthy volunteers aged 18-27 completed 60 trials of 60 s each, organized into six randomized attention-switching blocks of 10 trials. EEG was recorded with a Neuroscan system at 500 Hz, including EOG, EMG and trigger channels. The original CNT files were converted to BrainVision format for this BIDS release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,10 +68,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9559aecba2d59a93dbbeca216eb74221653e94d5659d6cb247441fa7c9bcf2d1"
+  "source_hash": "a84246fc7ece0347ba17f753f27537af481bc4f73601c790d5c2dd0c9f807636"
 }
