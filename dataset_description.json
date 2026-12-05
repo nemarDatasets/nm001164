@@ -23,6 +23,6 @@
   "EthicsApprovals": [
     "The experimental procedures were reviewed and approved by the Ethical Review Board of the Southern University of Science and Technology (Approval No. 2022DZX003)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

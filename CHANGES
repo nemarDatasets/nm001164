@@ -1,3 +1,7 @@
+1.0.2 2026-12-05
+  - README: stated how the participant count of the associated publication relates to the subject labels in the tree.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

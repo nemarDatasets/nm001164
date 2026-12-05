@@ -15,7 +15,7 @@ Wang, Xuefei, Ding, Yuting, Ban, Yueting, Wang, Lei, Chen, Fei. "AASD: An Open N
 ## Source
 Upstream record: AASD: An Open Non-Invasive EEG Dataset for Spontaneous Auditory Attention Switch Decoding, https://doi.org/10.5281/zenodo.24460140 (CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1038/s41597-026-07244-w
-Participant count: the upstream record states no participant count; the 18 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Participant count: the upstream record states that eighteen healthy volunteers took part; the 18 subject labels in this release come from the upstream file and folder names (one recording file per label), and no mapping of labels to people beyond that was added or inferred.
 
 ## What was converted
 - Every recording file of the type above found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
