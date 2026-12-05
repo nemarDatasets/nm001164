@@ -1,0 +1,28 @@
+{
+  "Name": "AASD: An Open Non-Invasive EEG Dataset for Spontaneous Auditory Attention Switch Decoding",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Wang, Xuefei",
+    "Ding, Yuting",
+    "Ban, Yueting",
+    "Wang, Lei",
+    "Chen, Fei"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.24460140",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.24460140"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-07244-w",
+    "https://zenodo.org/doi/10.5281/zenodo.24460140"
+  ],
+  "EthicsApprovals": [
+    "The experimental procedures were reviewed and approved by the Ethical Review Board of the Southern University of Science and Technology (Approval No. 2022DZX003)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
