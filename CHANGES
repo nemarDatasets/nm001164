@@ -1,3 +1,10 @@
+1.0.3 2026-12-05
+  - channels.tsv: HEO, VEO typed EOG (they were typed EEG); EEGChannelCount/EOGChannelCount updated in 18 sidecars.
+  - task label `attentionswitch` replaces `aasdopennon` (taken from the upstream record text ("six randomized attention-switching blocks"), because the file names carry no task name).
+  - README: description cut at a sentence end instead of mid-word.
+  - README: corrected statements about channel types, label provenance, participant count and left-out files.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - README: stated how the participant count of the associated publication relates to the subject labels in the tree.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
