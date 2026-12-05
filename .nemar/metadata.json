@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wang, Xuefei": {},
+    "Ding, Yuting": {},
+    "Ban, Yueting": {},
+    "Wang, Lei": {},
+    "Chen, Fei": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24460140",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-07244-w",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001164",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001164",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "AASD: An Open Non-Invasive EEG Dataset for Spontaneous Auditory Attention Switch Decoding",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.74 GB (37 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "The Auditory Attention Switching Dataset (AASD) is an open EEG collection for studying spontaneous auditory attention switching in natural listening environments, as opposed to externally cued transitions. It contains Neuroscan EEG recordings from 18 healthy native Mandarin-speaking adults (18-27 years), about 30 hours in total, converted to BIDS. The dataset supports research on natural auditory attention and the development of neural decoding algorithms for auditory brain-computer interfaces.",
+  "methods_description": "EEG was recorded with a Neuroscan system at 500 Hz from 18 healthy native Mandarin speakers with normal hearing. The original CNT files were converted to BrainVision format (float32) with MNE-Python and mne-bids, without filtering, resampling or re-referencing. Event markers were written to events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory attention"
+    },
+    {
+      "term": "attention switching"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "neural decoding"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "4bc63ebe73e2b74ea5ae8a1c43645b45b077c33cb66dce48b969c0b4190b783f"
+}
